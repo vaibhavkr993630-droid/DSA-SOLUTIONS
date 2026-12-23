@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0301-remove-invalid-parentheses](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0301-remove-invalid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0064-minimum-path-sum](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0064-minimum-path-sum) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/3665-twisted-mirror-path-count) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3983-subsequence-after-one-replacement](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/3983-subsequence-after-one-replacement) |
@@ -283,4 +286,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/2097-valid-arrangement-of-pairs) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/vaibhavkr993630-droid/DSA-SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
